@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Dashboard</p>
+          <h1>Student Management System</h1>
+          <p class="subtitle">Add, update, search, and remove student records with ease.</p>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2 id="formTitle">Add Student</h2>
+        <form id="studentForm">
+          <input type="hidden" id="studentId" />
+          <div class="grid">
+            <label>
+              Full Name
+              <input type="text" id="name" placeholder="Enter full name" required />
+            </label>
+            <label>
+              Email Address
+              <input type="email" id="email" placeholder="Enter email" required />
+            </label>
+            <label>
+              Course
+              <input type="text" id="course" placeholder="Enter course" required />
+            </label>
+            <label>
+              Grade
+              <input type="text" id="grade" placeholder="Enter grade" required />
+            </label>
+          </div>
+          <div class="actions">
+            <button type="submit" class="primary">Save Student</button>
+            <button type="button" id="cancelBtn" class="secondary hidden">Cancel</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="toolbar">
+          <h2>Student List</h2>
+          <input id="searchInput" type="search" placeholder="Search by name, email, or course" />
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Course</th>
+                <th>Grade</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="studentTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
